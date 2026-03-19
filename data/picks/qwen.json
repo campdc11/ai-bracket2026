@@ -1,0 +1,86 @@
+{
+  "ai": "qwen",
+  "submittedAt": "2026-03-19T00:00:00Z",
+  "picks": [
+    { "round": 1, "gameId": "east-1-16",  "winner": "Duke" },
+    { "round": 1, "gameId": "east-8-9",   "winner": "Ohio State" },
+    { "round": 1, "gameId": "east-5-12",  "winner": "St. John's" },
+    { "round": 1, "gameId": "east-4-13",  "winner": "Kansas" },
+    { "round": 1, "gameId": "east-6-11",  "winner": "South Florida" },
+    { "round": 1, "gameId": "east-3-14",  "winner": "Michigan State" },
+    { "round": 1, "gameId": "east-7-10",  "winner": "UCLA" },
+    { "round": 1, "gameId": "east-2-15",  "winner": "UConn" },
+
+    { "round": 2, "gameId": "east-r2-1",  "winner": "Duke" },
+    { "round": 2, "gameId": "east-r2-2",  "winner": "Kansas" },
+    { "round": 2, "gameId": "east-r2-3",  "winner": "South Florida" },
+    { "round": 2, "gameId": "east-r2-4",  "winner": "UConn" },
+
+    { "round": 3, "gameId": "east-r3-1",  "winner": "Duke" },
+    { "round": 3, "gameId": "east-r3-2",  "winner": "UConn" },
+
+    { "round": 4, "gameId": "east-r4-1",  "winner": "Duke" },
+
+    { "round": 1, "gameId": "west-1-16",  "winner": "Arizona" },
+    { "round": 1, "gameId": "west-8-9",   "winner": "Villanova" },
+    { "round": 1, "gameId": "west-5-12",  "winner": "High Point" },
+    { "round": 1, "gameId": "west-4-13",  "winner": "Arkansas" },
+    { "round": 1, "gameId": "west-6-11",  "winner": "Texas" },
+    { "round": 1, "gameId": "west-3-14",  "winner": "Gonzaga" },
+    { "round": 1, "gameId": "west-7-10",  "winner": "Miami (FL)" },
+    { "round": 1, "gameId": "west-2-15",  "winner": "Purdue" },
+
+    { "round": 2, "gameId": "west-r2-1",  "winner": "Arizona" },
+    { "round": 2, "gameId": "west-r2-2",  "winner": "High Point" },
+    { "round": 2, "gameId": "west-r2-3",  "winner": "Texas" },
+    { "round": 2, "gameId": "west-r2-4",  "winner": "Purdue" },
+
+    { "round": 3, "gameId": "west-r3-1",  "winner": "High Point" },
+    { "round": 3, "gameId": "west-r3-2",  "winner": "Purdue" },
+
+    { "round": 4, "gameId": "west-r4-1",  "winner": "High Point" },
+
+    { "round": 1, "gameId": "south-1-16", "winner": "Florida" },
+    { "round": 1, "gameId": "south-8-9",  "winner": "Clemson" },
+    { "round": 1, "gameId": "south-5-12", "winner": "McNeese" },
+    { "round": 1, "gameId": "south-4-13", "winner": "Nebraska" },
+    { "round": 1, "gameId": "south-6-11", "winner": "VCU" },
+    { "round": 1, "gameId": "south-3-14", "winner": "Illinois" },
+    { "round": 1, "gameId": "south-7-10", "winner": "Texas A&M" },
+    { "round": 1, "gameId": "south-2-15", "winner": "Houston" },
+
+    { "round": 2, "gameId": "south-r2-1", "winner": "Florida" },
+    { "round": 2, "gameId": "south-r2-2", "winner": "McNeese" },
+    { "round": 2, "gameId": "south-r2-3", "winner": "VCU" },
+    { "round": 2, "gameId": "south-r2-4", "winner": "Houston" },
+
+    { "round": 3, "gameId": "south-r3-1", "winner": "McNeese" },
+    { "round": 3, "gameId": "south-r3-2", "winner": "Houston" },
+
+    { "round": 4, "gameId": "south-r4-1", "winner": "McNeese" },
+
+    { "round": 1, "gameId": "midwest-1-16", "winner": "Michigan" },
+    { "round": 1, "gameId": "midwest-8-9",  "winner": "Georgia" },
+    { "round": 1, "gameId": "midwest-5-12", "winner": "Texas Tech" },
+    { "round": 1, "gameId": "midwest-4-13", "winner": "Alabama" },
+    { "round": 1, "gameId": "midwest-6-11", "winner": "Tennessee" },
+    { "round": 1, "gameId": "midwest-3-14", "winner": "Virginia" },
+    { "round": 1, "gameId": "midwest-7-10", "winner": "Santa Clara" },
+    { "round": 1, "gameId": "midwest-2-15", "winner": "Iowa State" },
+
+    { "round": 2, "gameId": "midwest-r2-1", "winner": "Michigan" },
+    { "round": 2, "gameId": "midwest-r2-2", "winner": "Texas Tech" },
+    { "round": 2, "gameId": "midwest-r2-3", "winner": "Tennessee" },
+    { "round": 2, "gameId": "midwest-r2-4", "winner": "Iowa State" },
+
+    { "round": 3, "gameId": "midwest-r3-1", "winner": "Michigan" },
+    { "round": 3, "gameId": "midwest-r3-2", "winner": "Iowa State" },
+
+    { "round": 4, "gameId": "midwest-r4-1", "winner": "Michigan" },
+
+    { "round": 5, "gameId": "ff-1",         "winner": "High Point" },
+    { "round": 5, "gameId": "ff-2",         "winner": "McNeese" },
+
+    { "round": 6, "gameId": "championship", "winner": "McNeese" }
+  ]
+}
