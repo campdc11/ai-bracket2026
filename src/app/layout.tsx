@@ -51,6 +51,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <nav style={{ marginLeft: "auto", display: "flex", gap: 24 }}>
             <a href="/" className="nav-link">Leaderboard</a>
             <a href="/compare" className="nav-link">Compare</a>
+            <a href="/results" className="nav-link">Results</a>
             <a href="/admin" className="nav-link">Admin</a>
           </nav>
         </header>

@@ -273,6 +273,23 @@ function RegionBracket({
   const labels = mirrored ? ROUND_LABELS_RTL : ROUND_LABELS_LTR;
   const getLeft = mirrored ? roundLeftPosMirrored : roundLeftPos;
 
+  // Build set of teams eliminated by known results across all rounds
+  const eliminated = new Set<string>();
+  for (const roundGames of games) {
+    for (const game of roundGames) {
+      const result = resultMap.get(game.gameId);
+      if (result) {
+        if (game.topTeam !== result.winner) eliminated.add(game.topTeam);
+        if (game.bottomTeam !== result.winner) eliminated.add(game.bottomTeam);
+      }
+    }
+  }
+
+  function slotStatus(team: string, game: BracketGame, r: number): TeamSlotStatus {
+    if (r > 0 && eliminated.has(team)) return "pick-wrong";
+    return getSlotStatus(team, game.gameId, game.aiPick, resultMap);
+  }
+
   return (
     <div style={{
       width: "100%",
@@ -337,8 +354,8 @@ function RegionBracket({
             roundGames.map((game, i) => {
               const top = gameTopPos(r, i);
               const left = getLeft(r);
-              const topStatus = getSlotStatus(game.topTeam, game.gameId, game.aiPick, resultMap);
-              const botStatus = getSlotStatus(game.bottomTeam, game.gameId, game.aiPick, resultMap);
+              const topStatus = slotStatus(game.topTeam, game, r);
+              const botStatus = slotStatus(game.bottomTeam, game, r);
 
               return (
                 <div
@@ -388,10 +405,27 @@ function FinalFourSection({
   const champResult = resultMap.get("championship");
   const champIsCorrect = !!(champPick && champResult && champResult.winner === champPick);
 
-  const ff1TopStatus = getSlotStatus(ff1TopTeam, "ff-1", ff1Pick, resultMap);
-  const ff1BotStatus = getSlotStatus(ff1BotTeam, "ff-1", ff1Pick, resultMap);
-  const ff2TopStatus = getSlotStatus(ff2TopTeam, "ff-2", ff2Pick, resultMap);
-  const ff2BotStatus = getSlotStatus(ff2BotTeam, "ff-2", ff2Pick, resultMap);
+  // Teams eliminated by known E8/FF results
+  const ffEliminated = new Set<string>();
+  for (const [gameId, teams] of [
+    ["ff-1", [ff1TopTeam, ff1BotTeam]],
+    ["ff-2", [ff2TopTeam, ff2BotTeam]],
+  ] as [string, string[]][]) {
+    const result = resultMap.get(gameId);
+    if (result) {
+      teams.forEach(t => { if (t !== result.winner) ffEliminated.add(t); });
+    }
+  }
+
+  function ffStatus(team: string, gameId: string, pick: string | null): TeamSlotStatus {
+    if (ffEliminated.has(team)) return "pick-wrong";
+    return getSlotStatus(team, gameId, pick, resultMap);
+  }
+
+  const ff1TopStatus = ffStatus(ff1TopTeam, "ff-1", ff1Pick);
+  const ff1BotStatus = ffStatus(ff1BotTeam, "ff-1", ff1Pick);
+  const ff2TopStatus = ffStatus(ff2TopTeam, "ff-2", ff2Pick);
+  const ff2BotStatus = ffStatus(ff2BotTeam, "ff-2", ff2Pick);
 
   return (
     <div style={{ marginTop: 40 }}>
