@@ -1,40 +1,269 @@
 {
-  "lastUpdated": "2026-03-21T14:16:42.125Z",
+  "lastUpdated": "2026-03-21T22:22:41.905Z",
   "games": [
-    { "gameId": "east-1-16", "round": 1, "winner": "Duke", "winnerSeed": 1, "loserSeed": 16, "upset": false },
-    { "gameId": "east-8-9", "round": 1, "winner": "TCU", "winnerSeed": 9, "loserSeed": 8, "upset": true },
-    { "gameId": "east-5-12", "round": 1, "winner": "St. John's", "winnerSeed": 5, "loserSeed": 12, "upset": false },
-    { "gameId": "east-4-13", "round": 1, "winner": "Kansas", "winnerSeed": 4, "loserSeed": 13, "upset": false },
-    { "gameId": "east-6-11", "round": 1, "winner": "Louisville", "winnerSeed": 6, "loserSeed": 11, "upset": false },
-    { "gameId": "east-3-14", "round": 1, "winner": "Michigan State", "winnerSeed": 3, "loserSeed": 14, "upset": false },
-    { "gameId": "east-7-10", "round": 1, "winner": "UCLA", "winnerSeed": 7, "loserSeed": 10, "upset": false },
-    { "gameId": "east-2-15", "round": 1, "winner": "UConn", "winnerSeed": 2, "loserSeed": 15, "upset": false },
-
-    { "gameId": "west-1-16", "round": 1, "winner": "Arizona", "winnerSeed": 1, "loserSeed": 16, "upset": false },
-    { "gameId": "west-8-9", "round": 1, "winner": "Utah State", "winnerSeed": 9, "loserSeed": 8, "upset": true },
-    { "gameId": "west-5-12", "round": 1, "winner": "High Point", "winnerSeed": 12, "loserSeed": 5, "upset": true },
-    { "gameId": "west-4-13", "round": 1, "winner": "Arkansas", "winnerSeed": 4, "loserSeed": 13, "upset": false },
-    { "gameId": "west-6-11", "round": 1, "winner": "Texas", "winnerSeed": 11, "loserSeed": 6, "upset": true },
-    { "gameId": "west-3-14", "round": 1, "winner": "Gonzaga", "winnerSeed": 3, "loserSeed": 14, "upset": false },
-    { "gameId": "west-7-10", "round": 1, "winner": "Miami (FL)", "winnerSeed": 7, "loserSeed": 10, "upset": false },
-    { "gameId": "west-2-15", "round": 1, "winner": "Purdue", "winnerSeed": 2, "loserSeed": 15, "upset": false },
-
-    { "gameId": "south-1-16", "round": 1, "winner": "Florida", "winnerSeed": 1, "loserSeed": 16, "upset": false },
-    { "gameId": "south-8-9", "round": 1, "winner": "Iowa", "winnerSeed": 9, "loserSeed": 8, "upset": true },
-    { "gameId": "south-5-12", "round": 1, "winner": "Vanderbilt", "winnerSeed": 5, "loserSeed": 12, "upset": false },
-    { "gameId": "south-4-13", "round": 1, "winner": "Nebraska", "winnerSeed": 4, "loserSeed": 13, "upset": false },
-    { "gameId": "south-6-11", "round": 1, "winner": "VCU", "winnerSeed": 11, "loserSeed": 6, "upset": true },
-    { "gameId": "south-3-14", "round": 1, "winner": "Illinois", "winnerSeed": 3, "loserSeed": 14, "upset": false },
-    { "gameId": "south-7-10", "round": 1, "winner": "Texas A&M", "winnerSeed": 10, "loserSeed": 7, "upset": true },
-    { "gameId": "south-2-15", "round": 1, "winner": "Houston", "winnerSeed": 2, "loserSeed": 15, "upset": false },
-
-    { "gameId": "midwest-1-16", "round": 1, "winner": "Michigan", "winnerSeed": 1, "loserSeed": 16, "upset": false },
-    { "gameId": "midwest-8-9", "round": 1, "winner": "Saint Louis", "winnerSeed": 9, "loserSeed": 8, "upset": true },
-    { "gameId": "midwest-5-12", "round": 1, "winner": "Texas Tech", "winnerSeed": 5, "loserSeed": 12, "upset": false },
-    { "gameId": "midwest-4-13", "round": 1, "winner": "Alabama", "winnerSeed": 4, "loserSeed": 13, "upset": false },
-    { "gameId": "midwest-6-11", "round": 1, "winner": "Tennessee", "winnerSeed": 6, "loserSeed": 11, "upset": false },
-    { "gameId": "midwest-3-14", "round": 1, "winner": "Virginia", "winnerSeed": 3, "loserSeed": 14, "upset": false },
-    { "gameId": "midwest-7-10", "round": 1, "winner": "Kentucky", "winnerSeed": 7, "loserSeed": 10, "upset": false },
-    { "gameId": "midwest-2-15", "round": 1, "winner": "Iowa State", "winnerSeed": 2, "loserSeed": 15, "upset": false }
+    {
+      "gameId": "east-1-16",
+      "round": 1,
+      "winner": "Duke",
+      "winnerSeed": 1,
+      "loserSeed": 16,
+      "upset": false
+    },
+    {
+      "gameId": "east-8-9",
+      "round": 1,
+      "winner": "TCU",
+      "winnerSeed": 9,
+      "loserSeed": 8,
+      "upset": true
+    },
+    {
+      "gameId": "east-5-12",
+      "round": 1,
+      "winner": "St. John's",
+      "winnerSeed": 5,
+      "loserSeed": 12,
+      "upset": false
+    },
+    {
+      "gameId": "east-4-13",
+      "round": 1,
+      "winner": "Kansas",
+      "winnerSeed": 4,
+      "loserSeed": 13,
+      "upset": false
+    },
+    {
+      "gameId": "east-6-11",
+      "round": 1,
+      "winner": "Louisville",
+      "winnerSeed": 6,
+      "loserSeed": 11,
+      "upset": false
+    },
+    {
+      "gameId": "east-3-14",
+      "round": 1,
+      "winner": "Michigan State",
+      "winnerSeed": 3,
+      "loserSeed": 14,
+      "upset": false
+    },
+    {
+      "gameId": "east-7-10",
+      "round": 1,
+      "winner": "UCLA",
+      "winnerSeed": 7,
+      "loserSeed": 10,
+      "upset": false
+    },
+    {
+      "gameId": "east-2-15",
+      "round": 1,
+      "winner": "UConn",
+      "winnerSeed": 2,
+      "loserSeed": 15,
+      "upset": false
+    },
+    {
+      "gameId": "west-1-16",
+      "round": 1,
+      "winner": "Arizona",
+      "winnerSeed": 1,
+      "loserSeed": 16,
+      "upset": false
+    },
+    {
+      "gameId": "west-8-9",
+      "round": 1,
+      "winner": "Utah State",
+      "winnerSeed": 9,
+      "loserSeed": 8,
+      "upset": true
+    },
+    {
+      "gameId": "west-5-12",
+      "round": 1,
+      "winner": "High Point",
+      "winnerSeed": 12,
+      "loserSeed": 5,
+      "upset": true
+    },
+    {
+      "gameId": "west-4-13",
+      "round": 1,
+      "winner": "Arkansas",
+      "winnerSeed": 4,
+      "loserSeed": 13,
+      "upset": false
+    },
+    {
+      "gameId": "west-6-11",
+      "round": 1,
+      "winner": "Texas",
+      "winnerSeed": 11,
+      "loserSeed": 6,
+      "upset": true
+    },
+    {
+      "gameId": "west-3-14",
+      "round": 1,
+      "winner": "Gonzaga",
+      "winnerSeed": 3,
+      "loserSeed": 14,
+      "upset": false
+    },
+    {
+      "gameId": "west-7-10",
+      "round": 1,
+      "winner": "Miami (FL)",
+      "winnerSeed": 7,
+      "loserSeed": 10,
+      "upset": false
+    },
+    {
+      "gameId": "west-2-15",
+      "round": 1,
+      "winner": "Purdue",
+      "winnerSeed": 2,
+      "loserSeed": 15,
+      "upset": false
+    },
+    {
+      "gameId": "south-1-16",
+      "round": 1,
+      "winner": "Florida",
+      "winnerSeed": 1,
+      "loserSeed": 16,
+      "upset": false
+    },
+    {
+      "gameId": "south-8-9",
+      "round": 1,
+      "winner": "Iowa",
+      "winnerSeed": 9,
+      "loserSeed": 8,
+      "upset": true
+    },
+    {
+      "gameId": "south-5-12",
+      "round": 1,
+      "winner": "Vanderbilt",
+      "winnerSeed": 5,
+      "loserSeed": 12,
+      "upset": false
+    },
+    {
+      "gameId": "south-4-13",
+      "round": 1,
+      "winner": "Nebraska",
+      "winnerSeed": 4,
+      "loserSeed": 13,
+      "upset": false
+    },
+    {
+      "gameId": "south-6-11",
+      "round": 1,
+      "winner": "VCU",
+      "winnerSeed": 11,
+      "loserSeed": 6,
+      "upset": true
+    },
+    {
+      "gameId": "south-3-14",
+      "round": 1,
+      "winner": "Illinois",
+      "winnerSeed": 3,
+      "loserSeed": 14,
+      "upset": false
+    },
+    {
+      "gameId": "south-7-10",
+      "round": 1,
+      "winner": "Texas A&M",
+      "winnerSeed": 10,
+      "loserSeed": 7,
+      "upset": true
+    },
+    {
+      "gameId": "south-2-15",
+      "round": 1,
+      "winner": "Houston",
+      "winnerSeed": 2,
+      "loserSeed": 15,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-1-16",
+      "round": 1,
+      "winner": "Michigan",
+      "winnerSeed": 1,
+      "loserSeed": 16,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-8-9",
+      "round": 1,
+      "winner": "Saint Louis",
+      "winnerSeed": 9,
+      "loserSeed": 8,
+      "upset": true
+    },
+    {
+      "gameId": "midwest-5-12",
+      "round": 1,
+      "winner": "Texas Tech",
+      "winnerSeed": 5,
+      "loserSeed": 12,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-4-13",
+      "round": 1,
+      "winner": "Alabama",
+      "winnerSeed": 4,
+      "loserSeed": 13,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-6-11",
+      "round": 1,
+      "winner": "Tennessee",
+      "winnerSeed": 6,
+      "loserSeed": 11,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-3-14",
+      "round": 1,
+      "winner": "Virginia",
+      "winnerSeed": 3,
+      "loserSeed": 14,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-7-10",
+      "round": 1,
+      "winner": "Kentucky",
+      "winnerSeed": 7,
+      "loserSeed": 10,
+      "upset": false
+    },
+    {
+      "gameId": "midwest-2-15",
+      "round": 1,
+      "winner": "Iowa State",
+      "winnerSeed": 2,
+      "loserSeed": 15,
+      "upset": false
+    },
+    {
+      "gameId": "east-r2-1",
+      "round": 2,
+      "winner": "Michigan State",
+      "winnerSeed": 3,
+      "loserSeed": 0,
+      "upset": false
+    }
   ]
 }
